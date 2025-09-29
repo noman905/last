@@ -17,11 +17,12 @@ export default function Home() {
     <>
     <Navbar />
     <Hero />
+    <AboutCoach />
     <Services />
     <PainPoints />
     <WhyWorkWithMe />
     <TestimonialsSection />
-    <AboutCoach />
+    
     <CTASection />
     <FAQSection />
     <Footer />
