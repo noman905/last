@@ -23,7 +23,7 @@ export default function AboutCoach() {
           <p className="text-base sm:text-lg text-gray-700 leading-relaxed">
             I work with SME owners and advisors to help them break through complexity ceilings,
             scale strategically, and prepare their businesses for high-value exits. With proven
-            systems and real outcomes — this isn't theory. It's execution with impact.
+            systems and real outcomes — this is not theory. Its execution with impact.
           </p>
         </motion.div>
 
